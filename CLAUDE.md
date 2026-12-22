@@ -28,7 +28,7 @@ https://github.com/Gmax-13/Altero (private).
 
 - Windows 11, Ryzen 7 260, 16 GB RAM, an RTX 5050 Laptop GPU with 8 GB (driver 582.05, which reports CUDA 13.0) and a Radeon 780M.
 - Python 3.12 venv. torch 2.13.0+cu132 and onnxruntime-gpu 1.30.0 work on the 13.0 driver through CUDA minor-version compatibility.
-- ffmpeg 9.1 (winget Gyan.FFmpeg), OBS Studio 33.0.3 and the VS 2022 C++ Build Tools are installed. No virtual audio cable is installed yet; VB-Cable is a manual install for the user.
+- ffmpeg 9.1 (winget Gyan.FFmpeg), OBS Studio 33.0.3 and the VS 2022 C++ Build Tools are installed. VB-Audio Virtual Cable (Pack46) is installed too. In VCClient it shows as "CABLE Input (VB-Audio Virtual Cable)" for output and "CABLE Output (VB-Audio Virtual Cable)" for input. Installing it made CABLE Input the Windows default speaker, so the default was set back to the Realtek speakers through IPolicyConfig. Watch for this after any driver reinstall.
 - Measured: detection takes 12.5 ms at det 640, the swap 26 ms, and the full live loop about 39 ms per frame. The webcam drops to 10–15 fps in dim light and is then the bottleneck. These numbers were measured on battery.
 
 ## Status (2026-12-23)
