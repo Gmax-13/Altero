@@ -1,0 +1,5 @@
+# Altero = face engine (Deep-Live-Cam) + voice engine (VCClient, a prebuilt
+# binary fetched by setup.ps1) + the Altero app.
+-r face/requirements.txt
+pyvirtualcam==0.15.0
+requests>=2.32

@@ -1,0 +1,24 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Large or downloaded files (setup.ps1 fetches them)
+face/models/*.onnx
+face/models/*.pth
+voice/vcclient/
+altero/assets/altero.ico
+
+# Runtime output
+*.log
+switch_states.json
+.tmp/
+temp/
+face/temp/
+
+# Editors / tools
+.vscode/
+.idea/
+.claude/
+.meridian/
